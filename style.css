@@ -1,0 +1,22 @@
+.hero {
+            background: url('./img.webp') center/cover no-repeat;
+            height: 85vh;
+            display: flex;
+            align-items: center;
+            color: white;
+        }
+        .hero-bg {
+            background: rgba(0,0,0,0.5);
+            padding: 60px;
+        }
+        .doctor-img {
+            height: 220px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        .quote{
+            color: gray;
+            text-align: center;
+        }
+        
+    
